@@ -30,7 +30,7 @@
 
 <p>
   <a href="https://open.spotify.com/">
-    <img width="420" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=spotify-embed&show_offline=false&background_color=161b22&interchange=false&bar_color=3fb950&bar_color_cover=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
+    <img width="380" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=novatorem&show_offline=false&background_color=161b22&interchange=false&bar_color=3fb950&bar_color_cover=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
   </a>
 </p>
 

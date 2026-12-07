@@ -6,7 +6,7 @@
 
 <p>
   Student &amp; Rustacean crafting native desktop apps, cross-platform tools, and clean systems software.<br/>
-  Always open to interesting ideas &amp; collaborations — feel free to email me at <a href="mailto:billblueinnit@gmail.com">billblueinnit@gmail.com</a>!
+  Always open to interesting ideas &amp; collaborations — feel free to email me!
 </p>
 
 <p>

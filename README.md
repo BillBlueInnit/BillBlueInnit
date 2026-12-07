@@ -41,11 +41,7 @@
     <img alt="Flutter" src="https://img.shields.io/badge/Flutter-161b22?style=for-the-badge&logo=flutter&logoColor=54c5f8" />
   </picture>
   &nbsp;
-  <a href="mailto:billblueinnit@gmail.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-f6f8fa?style=for-the-badge&logo=gmail&logoColor=0969da" />
-    <img alt="Email" src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff" />
-  </picture></a>
+  <a href="mailto:billblueinnit@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-f6f8fa?style=for-the-badge&logo=gmail&logoColor=0969da" /><img alt="Email" src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff" /></picture></a>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=BillBlueInnit&style=for-the-badge&color=58a6ff&labelColor=161b22&label=VIEWS" />
     <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=BillBlueInnit&style=for-the-badge&color=0969da&labelColor=f6f8fa&label=VIEWS" />
@@ -70,11 +66,7 @@
 
 <!-- Spotify Now Playing + GitHub Streak (Equal 112px height, flush alignment with Row 1) -->
 <p>
-  <a href="https://open.spotify.com/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=161b22&interchange=true&bar_color=58a6ff&bar_color_cover=false&profanity=false&hide_remaster=false" />
-    <source media="(prefers-color-scheme: light)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=ffffff&interchange=true&bar_color=0969da&bar_color_cover=false&profanity=false&hide_remaster=false" />
-    <img height="112" alt="Spotify Now Playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=161b22&interchange=true&bar_color=58a6ff&bar_color_cover=false&profanity=false&hide_remaster=false" />
-  </picture></a>
+  <a href="https://open.spotify.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=161b22&interchange=true&bar_color=58a6ff&bar_color_cover=false&profanity=false&hide_remaster=false" /><source media="(prefers-color-scheme: light)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=ffffff&interchange=true&bar_color=0969da&bar_color_cover=false&profanity=false&hide_remaster=false" /><img height="112" alt="Spotify Now Playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=161b22&interchange=true&bar_color=58a6ff&bar_color_cover=false&profanity=false&hide_remaster=false" /></picture></a>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=BillBlueInnit&background=161B22&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=9DA7B3&card_width=325&card_height=112&border_radius=6" />

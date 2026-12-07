@@ -1,16 +1,15 @@
-<div align="center">
-
-<a href="https://github.com/BillBlueInnit">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&multiline=false&width=640&height=48&lines=Hi%2C+I'm+Bill+Blue+%F0%9F%91%8B;Rustacean+%26+Student+Developer+%F0%9F%A6%80;Building+Native+Desktop+%26+Mobile+Tools+%E2%9C%A8;Always+Exploring+Systems+%26+UI+Engineering+%F0%9F%9A%80" alt="Typing SVG" />
+<a href="https://open.spotify.com/">
+  <img align="right" width="320" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=novatorem&show_offline=false&background_color=161b22&interchange=false&bar_color=3fb950&bar_color_cover=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
 </a>
 
-<p>
-  Student &amp; Rustacean crafting native desktop apps, cross-platform tools, and clean systems software.<br/>
-  Always open to interesting ideas &amp; collaborations — feel free to email me!
-</p>
+<a href="https://github.com/BillBlueInnit">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1400&color=58A6FF&vCenter=true&multiline=false&width=440&height=42&lines=Hi%2C+I'm+Bill+Blue+%F0%9F%91%8B;Rustacean+%26+Student+Developer+%F0%9F%A6%80;Building+Native+Desktop+%26+Mobile+Tools+%E2%9C%A8;Exploring+Systems+%26+UI+Engineering+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
+
+Student &amp; Rustacean crafting native desktop apps, cross-platform tools, and clean systems software.
+Always open to interesting ideas &amp; collaborations — feel free to email me!
 
 <p>
-  <a href="https://github.com/BillBlueInnit"><img src="https://img.shields.io/badge/GitHub-21262d?style=for-the-badge&logo=github&logoColor=e6edf3" alt="GitHub" /></a>
   <a href="mailto:billblueinnit@gmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=f85149" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=BillBlueInnit&style=for-the-badge&color=238636&labelColor=21262d&label=VIEWS" alt="Profile Views" />
 </p>
@@ -23,21 +22,17 @@
   <img src="https://img.shields.io/badge/Flutter-21262d?style=for-the-badge&logo=flutter&logoColor=54c5f8" alt="Flutter" />
 </p>
 
-<p>
-  <img height="155em" src="https://github-stats-extended.vercel.app/api?username=BillBlueInnit&show_icons=true&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3" alt="BillBlueInnit's GitHub Stats" />
-  <img height="155em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=e6edf3" alt="Top Languages" />
-</p>
+<br clear="both" />
 
-<p>
-  <a href="https://open.spotify.com/">
-    <img width="380" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=novatorem&show_offline=false&background_color=161b22&interchange=false&bar_color=3fb950&bar_color_cover=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
-  </a>
-</p>
+<div align="center">
+  <p>
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=BillBlueInnit&show_icons=true&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3" alt="BillBlueInnit's GitHub Stats" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=e6edf3" alt="Top Languages" />
+  </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BillBlueInnit/BillBlueInnit/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BillBlueInnit/BillBlueInnit/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/BillBlueInnit/BillBlueInnit/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BillBlueInnit/BillBlueInnit/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BillBlueInnit/BillBlueInnit/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/BillBlueInnit/BillBlueInnit/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>

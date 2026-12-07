@@ -1,5 +1,5 @@
 <a href="https://open.spotify.com/">
-  <img align="right" width="320" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=novatorem&show_offline=false&background_color=161b22&interchange=true&bar_color=3fb950&bar_color_cover=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
+  <img align="right" width="320" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=161b22&interchange=true&bar_color=3fb950&bar_color_cover=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
 </a>
 
 <a href="https://github.com/BillBlueInnit">

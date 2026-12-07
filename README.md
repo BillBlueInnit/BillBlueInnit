@@ -6,7 +6,8 @@
 </a>
 
 <p>
-  Student &amp; Rustacean crafting native desktop apps, cross-platform tools, and clean systems software.
+  Student &amp; Rustacean crafting native desktop apps, cross-platform tools, and clean systems software.<br/>
+  Always open to interesting ideas &amp; collaborations — feel free to email me at <a href="mailto:billblueinnit@gmail.com">billblueinnit@gmail.com</a>!
 </p>
 
 <!-- Social Links & Profile Views (GitHub Dark #21262d / #238636) -->
@@ -37,18 +38,18 @@
 ### GitHub Stats
 
 <p>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=BillBlueInnit&show_icons=true&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3" alt="BillBlueInnit's GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=e6edf3" alt="Top Languages" />
+  <img height="170em" src="https://github-stats-extended.vercel.app/api?username=BillBlueInnit&show_icons=true&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3" alt="BillBlueInnit's GitHub Stats" />
+  <img height="170em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=e6edf3" alt="Top Languages" />
 </p>
 
 ---
 
 ### Now Playing
 
-<!-- Spotify Now Playing (GitHub Dark Default #0d1117) -->
+<!-- Spotify Now Playing (Compact horizontal card, GitHub Dark Default) -->
 <p>
   <a href="https://open.spotify.com/">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false&bar_color=3fb950&bar_color_cover=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
+    <img width="360" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=compact&show_offline=false&background_color=0d1117&interchange=false&bar_color=3fb950&bar_color_cover=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
   </a>
 </p>
 

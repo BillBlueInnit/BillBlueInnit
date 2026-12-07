@@ -3,7 +3,7 @@
 </a>
 
 <a href="https://github.com/BillBlueInnit">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1400&color=58A6FF&vCenter=true&multiline=false&width=440&height=42&lines=Hi%2C+I'm+Bill+Blue+%F0%9F%91%8B;Rustacean+%26+Student+Developer+%F0%9F%A6%80;Building+Native+Desktop+%26+Mobile+Tools+%E2%9C%A8;Exploring+Systems+%26+UI+Engineering+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1400&color=58A6FF&vCenter=true&multiline=false&width=440&height=40&lines=Hi%2C+I'm+Bill+Blue+%F0%9F%91%8B;Rustacean+%26+Student+Dev+%F0%9F%A6%80;Native+Desktop+%26+Mobile+Apps+%E2%9C%A8;Systems+%26+UI+Engineering+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 Student &amp; Rustacean crafting native desktop apps, cross-platform tools, and clean systems software.

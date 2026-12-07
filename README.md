@@ -1,5 +1,5 @@
 <a href="https://open.spotify.com/">
-  <img align="right" width="320" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=161b22&interchange=true&bar_color=3fb950&bar_color_cover=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
+  <img align="right" width="340" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=compact&show_offline=false&background_color=161b22&interchange=true&bar_color=3fb950&bar_color_cover=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
 </a>
 
 <a href="https://github.com/BillBlueInnit">
@@ -14,17 +14,17 @@ Always open to interesting ideas &amp; collaborations — feel free to email me!
   <img src="https://komarev.com/ghpvc/?username=BillBlueInnit&style=for-the-badge&color=238636&labelColor=21262d&label=VIEWS" alt="Profile Views" />
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Rust-21262d?style=for-the-badge&logo=rust&logoColor=dea584" alt="Rust" />
-  <img src="https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript&logoColor=3178c6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-21262d?style=for-the-badge&logo=javascript&logoColor=f7df1e" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Go-21262d?style=for-the-badge&logo=go&logoColor=00add8" alt="Go" />
-  <img src="https://img.shields.io/badge/Flutter-21262d?style=for-the-badge&logo=flutter&logoColor=54c5f8" alt="Flutter" />
-</p>
-
 <br clear="both" />
 
 <div align="center">
+  <p>
+    <img src="https://img.shields.io/badge/Rust-21262d?style=for-the-badge&logo=rust&logoColor=dea584" alt="Rust" />
+    <img src="https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript&logoColor=3178c6" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/JavaScript-21262d?style=for-the-badge&logo=javascript&logoColor=f7df1e" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/Go-21262d?style=for-the-badge&logo=go&logoColor=00add8" alt="Go" />
+    <img src="https://img.shields.io/badge/Flutter-21262d?style=for-the-badge&logo=flutter&logoColor=54c5f8" alt="Flutter" />
+  </p>
+
   <p>
     <img height="165" src="https://github-stats-extended.vercel.app/api?username=BillBlueInnit&show_icons=true&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3" alt="BillBlueInnit's GitHub Stats" />
     <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&theme=github_dark&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=e6edf3" alt="Top Languages" />

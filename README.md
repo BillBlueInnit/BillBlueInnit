@@ -10,7 +10,7 @@
 </a>
 
 <p>
-  Student &amp; Rustacean crafting native desktop apps &amp; systems tools — feel free to email me!
+  Student &amp; Rustacean crafting native desktop apps &amp; systems tools — feel free to text me!
 </p>
 
 <!-- Tech Stack & Contact Badges (Auto Dark / Light) -->
@@ -41,13 +41,11 @@
     <img alt="Flutter" src="https://img.shields.io/badge/Flutter-161b22?style=for-the-badge&logo=flutter&logoColor=54c5f8" />
   </picture>
   &nbsp;
-  <a href="mailto:billblueinnit@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-f6f8fa?style=for-the-badge&logo=gmail&logoColor=0969da" />
-      <img alt="Email" src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff" />
-    </picture>
-  </a>
+  <a href="mailto:billblueinnit@gmail.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-f6f8fa?style=for-the-badge&logo=gmail&logoColor=0969da" />
+    <img alt="Email" src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff" />
+  </picture></a>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=BillBlueInnit&style=for-the-badge&color=58a6ff&labelColor=161b22&label=VIEWS" />
     <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=BillBlueInnit&style=for-the-badge&color=0969da&labelColor=f6f8fa&label=VIEWS" />
@@ -55,33 +53,33 @@
   </picture>
 </p>
 
-<!-- GitHub Stats & Most Used Languages (Auto Dark / Light) -->
+<!-- GitHub Stats & Most Used Languages (Auto Dark / Light, 6px GitHub radius) -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=BillBlueInnit&show_icons=true&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=BillBlueInnit&show_icons=true&bg_color=ffffff&border_color=d0d7de&title_color=0969da&icon_color=0969da&text_color=1f2328" />
-    <img height="165" alt="BillBlueInnit's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=BillBlueInnit&show_icons=true&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=BillBlueInnit&show_icons=true&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3&border_radius=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=BillBlueInnit&show_icons=true&bg_color=ffffff&border_color=d0d7de&title_color=0969da&icon_color=0969da&text_color=1f2328&border_radius=6" />
+    <img height="165" alt="BillBlueInnit's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=BillBlueInnit&show_icons=true&bg_color=161b22&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3&border_radius=6" />
   </picture>
+  &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=e6edf3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328" />
-    <img height="165" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=e6edf3" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=e6edf3&border_radius=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328&border_radius=6" />
+    <img height="165" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BillBlueInnit&layout=compact&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=e6edf3&border_radius=6" />
   </picture>
 </p>
 
-<!-- Spotify Now Playing + GitHub Streak (Aligned 2nd Row, Auto Dark / Light) -->
+<!-- Spotify Now Playing + GitHub Streak (Aligned 2nd Row, Auto Dark / Light, 6px GitHub radius) -->
 <p>
-  <a href="https://open.spotify.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=161b22&interchange=true&bar_color=58a6ff&bar_color_cover=false&profanity=false&hide_remaster=false" />
-      <source media="(prefers-color-scheme: light)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=ffffff&interchange=true&bar_color=0969da&bar_color_cover=false&profanity=false&hide_remaster=false" />
-      <img height="96" alt="Spotify Now Playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=161b22&interchange=true&bar_color=58a6ff&bar_color_cover=false&profanity=false&hide_remaster=false" />
-    </picture>
-  </a>
+  <a href="https://open.spotify.com/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=161b22&interchange=true&bar_color=58a6ff&bar_color_cover=false&profanity=false&hide_remaster=false" />
+    <source media="(prefers-color-scheme: light)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=ffffff&interchange=true&bar_color=0969da&bar_color_cover=false&profanity=false&hide_remaster=false" />
+    <img height="128" alt="Spotify Now Playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31s26fnitlomwpu4c5uttsjo4kmm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=161b22&interchange=true&bar_color=58a6ff&bar_color_cover=false&profanity=false&hide_remaster=false" />
+  </picture></a>
+  &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=BillBlueInnit&background=161B22&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&card_width=365&card_height=96&border_radius=6" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=BillBlueInnit&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=656D76&card_width=365&card_height=96&border_radius=6" />
-    <img height="96" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=BillBlueInnit&background=161B22&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&card_width=365&card_height=96&border_radius=6" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=BillBlueInnit&background=161B22&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=9DA7B3&card_width=400&card_height=145&border_radius=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=BillBlueInnit&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=24292F&dates=57606A&card_width=400&card_height=145&border_radius=6" />
+    <img height="128" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=BillBlueInnit&background=161B22&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=9DA7B3&card_width=400&card_height=145&border_radius=6" />
   </picture>
 </p>
 
